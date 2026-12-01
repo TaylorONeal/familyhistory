@@ -1,0 +1,28 @@
+# Never commit real case data
+cases/
+case/
+*-case/
+incoming/
+sources/
+work/
+book/exports/
+*.family-denylist*
+.family-denylist.txt
+
+# Images and records (examples use none)
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.heic
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db

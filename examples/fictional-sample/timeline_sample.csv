@@ -1,0 +1,3 @@
+event_id,person_id,unit,event_type,date_as_written,date_normalized,date_precision,place_as_written,place_modern,description,evidence_ids,catalog_ids,claim_class,chapter
+T-0201,P-0001,,promotion,3 Mar 1944,1944-03-03,day,Camp Example,Camp Example (closed),Promoted to Sgt,E-0101,SB1-0044,confirmed-individual,ch02
+T-0202,,[Nth] Engr C Bn,movement,12 OCT,1944-10-12,day,PONT-SUR-RIVE,Pont-sur-Rive,Battalion route map stop,E-0103,SB1-0045,unit-context-only,ch03
