@@ -11,7 +11,7 @@ Thanks for helping other families. Useful contributions:
 
 Do not add real names, units tied to a real person, service numbers, addresses, places that identify a family, photos, record images, or excerpts from your own research. Not in files, commit messages, pull request text, issues or comments.
 
-- Rewrite examples with invented people (see `examples/fictional-case/`) or neutral placeholders like `[Nth] Engineer Combat Battalion` and `Company B`.
+- Rewrite examples with invented people (see `examples/fictional-sample/`) or neutral placeholders like `[Nth] Engineer Combat Battalion` and `Company B`.
 - Rotate examples across states, countries and branches so nothing fingerprints one family.
 - Before opening a pull request, scan your changes with your own private denylist kept outside the repo:
 

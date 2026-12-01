@@ -44,7 +44,7 @@ flowchart LR
 | **References** | Folder architecture and every file's columns; image cataloging; agent operations; military records (general and U.S. field guide); newspapers; civil, migration and international records; book writing; handoff and release. | [`references/`](skills/research-family-history/references/) |
 | **Templates** | Every register (CSV headers), dossier, findings doc, subagent instructions, handoff, book plan, front matter, chapter, back matter. | [`templates/`](skills/research-family-history/templates/) |
 | **Scripts** | Scaffold a case, inventory and hash, merge and dedupe safely, assign IDs, make previews, batch work for subagents, validate catalog rows, rename from a saved map, check a manuscript, scan for private data. Python 3 standard library, plus Pillow for images. | [`scripts/`](skills/research-family-history/scripts/) |
-| **Fictional example** | Catalog rows, register rows and a short sample chapter showing the formats end to end. | [`examples/fictional-case/`](examples/fictional-case/) |
+| **Fictional example** | Catalog rows, register rows and a short sample chapter showing the formats end to end. | [`examples/fictional-sample/`](examples/fictional-sample/) |
 
 ---
 
@@ -182,7 +182,7 @@ Every image gets a stable ID (`SB1-0042`) and one row. Fronts and backs, multi-p
 | `military_relevance` | `high: personal statement about a river crossing` |
 | `privacy_flag` | `street address` (masked as `[street address]` in the text) |
 
-Full schema (20 columns), type vocabulary and rules: [`references/image-catalog.md`](skills/research-family-history/references/image-catalog.md). Six sample rows: [`examples/fictional-case/catalog_sample.csv`](examples/fictional-case/catalog_sample.csv).
+Full schema (20 columns), type vocabulary and rules: [`references/image-catalog.md`](skills/research-family-history/references/image-catalog.md). Six sample rows: [`examples/fictional-sample/catalog_sample.csv`](examples/fictional-sample/catalog_sample.csv).
 
 **What an item proves** (the rule that keeps the book honest):
 
@@ -203,7 +203,7 @@ The book is written from the registers, not from memory. Each chapter starts as 
 
 **Structure:** title page · frontispiece · dedication · *a note on the evidence* (the caveats page) · contents · chapters with inline images · afterword · timeline · service summary · notes · sources · how this was researched · acknowledgments · index of illustrations.
 
-**What it reads like** (from the [fictional sample chapter](examples/fictional-case/sample_chapter.md)):
+**What it reads like** (from the [fictional sample chapter](examples/fictional-sample/sample_chapter.md)):
 
 > The card carries no postmark and no date, and Henry did not name the town. The battalion did. Its own printed route map, which Henry brought home after the war, marks Pont-sur-Rive on 12 October 1944, one of fourteen stops between the Channel coast and the German border.²
 >
@@ -279,7 +279,7 @@ familyhistory/
     references/                     detailed routes and guides
     templates/                      every file the case needs
     scripts/                        helper scripts (Python 3, Pillow optional)
-  examples/fictional-case/          invented sample data and chapter
+  examples/fictional-sample/          invented sample data and chapter
 ```
 
 ---
